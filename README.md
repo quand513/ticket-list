@@ -1,10 +1,10 @@
 # Ticket-Liste
 
-Kandidaten-Aufgabe. Das Scaffolding steht, die Daten liegen in `src/data/tickets.ts`.
+Daten liegen in `src/data/tickets.ts`.
 
 ## Aufgabe
 
-Baue eine Ticket-Liste mit Textfilter, Sortierung und Seitenumbruch (Pagination).
+Baue eine Ticket-Liste mit Textfilter, Sortierung und Seitenumbruch (Pagination, max 10 Tickets).
 
 Entscheidend: Der aktuelle Zustand der Ansicht muss teilbar und deep-linkbar sein.
 
@@ -12,9 +12,7 @@ Entscheidend: Der aktuelle Zustand der Ansicht muss teilbar und deep-linkbar sei
   gefilterte, sortierte, paginierte Seite.
 - Ein Reload behält die Ansicht.
 - Vor und Zurück im Browser funktionieren.
-
-Wie du das schneidest, ist deine Entscheidung. Wenn Zeit bleibt, schreib einen Test
-fuer den Teil, den du fuer am fehleranfaelligsten haeltst.
+- Schreib einen Test fuer den Teil, den du fuer am fehleranfaelligsten haeltst.
 
 ## Rahmen
 

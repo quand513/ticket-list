@@ -1,9 +1,6 @@
 <script setup lang="ts">
 import { TICKETS } from '@/data/tickets'
 
-// STARTPUNKT.
-// Aktuell wird die volle, unveränderte Liste gerendert.
-// Deine Aufgabe steht in der README. Wie du das strukturierst, ist deine Entscheidung.
 const tickets = TICKETS
 </script>
 
